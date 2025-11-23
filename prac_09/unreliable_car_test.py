@@ -10,10 +10,8 @@ print(my_second_car)
 
 print("Reliability of 30:")
 while my_first_car.fuel > 0:
-    my_first_car.drive(20)
-    print(my_first_car)
+    print(my_first_car.drive(20))
 
 print("Reliability of 70:")
 while my_second_car.fuel > 0:
-    my_second_car.drive(20)
-    print(my_second_car)
+    print(my_second_car.drive(20))
