@@ -4,6 +4,11 @@ class Band:
         self.name = name
         self.musicians = []
 
-    def add
+    def add(self, musician):
+        self.musicians.append(musician)
 
-    def play
+    def play(self):
+        results = []
+        for musician in self.musicians:
+            results.append(musician.play())
+        return "\n".join(results)
