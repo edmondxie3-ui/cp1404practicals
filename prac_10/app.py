@@ -9,7 +9,7 @@ def hello_world():
 
 @app.route('/greet')
 @app.route('/greet/<name>')
-def greet(name="")
+def greet(name=""):
     return f"Hello {name}"
 
 @app.route('/convert/<celsius>')
