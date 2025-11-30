@@ -69,3 +69,22 @@ doctest.testmod()
 # and one more that you decide is a useful test.
 # Run your doctests and watch the tests fail.
 # Then write the body of the function so that the tests pass.
+def phrase_to_sentence(phrase):
+    """
+    Return to phrase as a sentence.
+    >>> phrase_to_sentence("hello")
+    'Hello.'
+    >>> phrase_to_sentence("It is an ex parrot.")
+    'It is an ex parrot.'
+    >>> phrase_to_sentence("hi there")
+    'Hi there.'
+    """
+
+    phrase = phrase.strip()
+
+    sentence = phrase[0].upper() + phrase[1:]
+
+    if not sentence.endswith('.'):
+        sentence += '.'
+
+    return sentence
