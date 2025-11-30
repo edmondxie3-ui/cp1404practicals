@@ -44,7 +44,11 @@ def run_tests():
     # Note that Car's __init__ function sets the fuel in one of two ways:
     # using the value passed in or the default
     # You should test both of these
+    car = Car()
+    assert car.fuel == 0
     car = Car(fuel=10)
+    assert car.fuel == 10
+
 
 
 run_tests()
